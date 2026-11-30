@@ -1,0 +1,110 @@
+model_key,socket,source_note
+athlon 3000g,AM4,AMD desktop APU AM4
+athlon pro 300ge,AM4,AMD desktop APU AM4
+ryzen 3 2200g,AM4,Zen+ Picasso AM4
+ryzen 3 3200g,AM4,Zen+ Picasso AM4
+ryzen 3 4100,AM4,Zen2 Renoir-X AM4
+ryzen 5 2400g,AM4,Zen+ Picasso AM4
+ryzen 5 3400g,AM4,Zen+ Picasso AM4
+ryzen 5 3500,AM4,Zen2 Matisse AM4
+ryzen 5 3600,AM4,Zen2 Matisse AM4
+ryzen 5 4600g,AM4,Zen2 Renoir AM4
+ryzen 5 pro 4650g,AM4,Zen2 Renoir PRO AM4
+ryzen 5 5500,AM4,Zen3 Cezanne AM4
+ryzen 5 5500gt,AM4,Zen3 Cezanne AM4
+ryzen 5 5600,AM4,Zen3 Vermeer AM4
+ryzen 5 5600x,AM4,Zen3 Vermeer AM4
+ryzen 5 5600g,AM4,Zen3 Cezanne AM4
+ryzen 5 5600gt,AM4,Zen3 Cezanne AM4
+ryzen 5 pro 5650g,AM4,Zen3 Cezanne PRO AM4
+ryzen 5 7500f,AM5,Zen4 Raphael AM5
+ryzen 5 7400f,AM5,Zen4 Raphael AM5
+ryzen 5 7600,AM5,Zen4 Raphael AM5
+ryzen 5 7600x,AM5,Zen4 Raphael AM5
+ryzen 5 7600x3d,AM5,Zen4 Raphael-X AM5
+ryzen 5 8400f,AM5,Zen4 Phoenix AM5
+ryzen 5 8500g,AM5,Zen4 Phoenix AM5
+ryzen 5 8600g,AM5,Zen4 Phoenix AM5
+ryzen 5 9600x,AM5,Zen5 Granite Ridge AM5
+ryzen 7 3700x,AM4,Zen2 Matisse AM4
+ryzen 7 5700x,AM4,Zen3 Vermeer AM4
+ryzen 7 5700x3d,AM4,Zen3 Vermeer-X AM4
+ryzen 7 5700g,AM4,Zen3 Cezanne AM4
+ryzen 7 pro 5755g,AM4,Zen3 Cezanne PRO AM4
+ryzen 7 5800x,AM4,Zen3 Vermeer AM4
+ryzen 7 5800x3d,AM4,Zen3 Vermeer-X AM4
+ryzen 7 7700,AM5,Zen4 Raphael AM5
+ryzen 7 7700x,AM5,Zen4 Raphael AM5
+ryzen 7 7800x3d,AM5,Zen4 Raphael-X AM5
+ryzen 7 8700g,AM5,Zen4 Phoenix AM5
+ryzen 7 9700x,AM5,Zen5 Granite Ridge AM5
+ryzen 7 9800x3d,AM5,Zen5 Granite Ridge-X AM5
+ryzen 7 9850x3d,AM5,Zen5 Granite Ridge-X AM5
+ryzen 9 5900x,AM4,Zen3 Vermeer AM4
+ryzen 9 5950x,AM4,Zen3 Vermeer AM4
+ryzen 9 7900x,AM5,Zen4 Raphael AM5
+ryzen 9 7900x3d,AM5,Zen4 Raphael-X AM5
+ryzen 9 7950x,AM5,Zen4 Raphael AM5
+ryzen 9 7950x3d,AM5,Zen4 Raphael-X AM5
+ryzen 9 9900x,AM5,Zen5 Granite Ridge AM5
+ryzen 9 9900x3d,AM5,Zen5 Granite Ridge-X AM5
+ryzen 9 9950x,AM5,Zen5 Granite Ridge AM5
+ryzen 9 9950x3d,AM5,Zen5 Granite Ridge-X AM5
+ryzen threadripper 1900x,sTR4,Threadripper 1000 sTR4
+pentium gold g6400,LGA1200,Comet Lake
+pentium gold g6405,LGA1200,Comet Lake Refresh
+pentium gold g7400,LGA1700,Alder Lake
+core i3 10100,LGA1200,Comet Lake
+core i3 10100f,LGA1200,Comet Lake
+core i3 10105,LGA1200,Comet Lake Refresh
+core i3 10105f,LGA1200,Comet Lake Refresh
+core i3 12100,LGA1700,Alder Lake
+core i3 12100f,LGA1700,Alder Lake
+core i3 13100,LGA1700,Raptor Lake
+core i3 14100,LGA1700,Raptor Lake Refresh
+core i5 10400,LGA1200,Comet Lake
+core i5 10400f,LGA1200,Comet Lake
+core i5 10500,LGA1200,Comet Lake
+core i5 10505,LGA1200,Comet Lake Refresh
+core i5 11400,LGA1200,Rocket Lake
+core i5 11400f,LGA1200,Rocket Lake
+core i5 11500,LGA1200,Rocket Lake
+core i5 12400,LGA1700,Alder Lake
+core i5 12400f,LGA1700,Alder Lake
+core i5 12500,LGA1700,Alder Lake
+core i5 12600k,LGA1700,Alder Lake
+core i5 13400,LGA1700,Raptor Lake
+core i5 13400f,LGA1700,Raptor Lake
+core i5 13500,LGA1700,Raptor Lake
+core i5 13600k,LGA1700,Raptor Lake
+core i5 13600kf,LGA1700,Raptor Lake
+core i5 14400,LGA1700,Raptor Lake Refresh
+core i5 14400f,LGA1700,Raptor Lake Refresh
+core i5 14500,LGA1700,Raptor Lake Refresh
+core i5 14600k,LGA1700,Raptor Lake Refresh
+core i5 14600kf,LGA1700,Raptor Lake Refresh
+core i5 7640x,LGA2066,Kaby Lake-X HEDT
+core i7 5930k,LGA2011-3,Haswell-E HEDT
+core i7 10700,LGA1200,Comet Lake
+core i7 10700k,LGA1200,Comet Lake
+core i7 11700,LGA1200,Rocket Lake
+core i7 12700,LGA1700,Alder Lake
+core i7 12700k,LGA1700,Alder Lake
+core i7 13700,LGA1700,Raptor Lake
+core i7 13700k,LGA1700,Raptor Lake
+core i7 13700kf,LGA1700,Raptor Lake
+core i7 14700,LGA1700,Raptor Lake Refresh
+core i7 14700k,LGA1700,Raptor Lake Refresh
+core i7 14700kf,LGA1700,Raptor Lake Refresh
+core i9 11900k,LGA1200,Rocket Lake
+core i9 12900k,LGA1700,Alder Lake
+core i9 13900k,LGA1700,Raptor Lake
+core i9 13900kf,LGA1700,Raptor Lake
+core i9 14900k,LGA1700,Raptor Lake Refresh
+core i9 14900kf,LGA1700,Raptor Lake Refresh
+core ultra 5 225,LGA1851,Arrow Lake
+core ultra 5 245k,LGA1851,Arrow Lake
+core ultra 5 250k,LGA1851,Arrow Lake
+core ultra 7 265k,LGA1851,Arrow Lake
+core ultra 7 270k,LGA1851,Arrow Lake
+core ultra 9 285k,LGA1851,Arrow Lake

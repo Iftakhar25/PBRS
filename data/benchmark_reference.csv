@@ -1,0 +1,52 @@
+category,model_key,performance_score,tier_label
+cpu,pentium gold g6400,8,Entry
+cpu,pentium gold g6405,9,Entry
+cpu,athlon pro 300ge,10,Entry
+cpu,ryzen 3 2200g,12,Entry
+cpu,ryzen 3 3200g,15,Entry
+cpu,core i3 10100,18,Budget
+cpu,core i3 10100f,18,Budget
+cpu,ryzen 3 4100,20,Budget
+cpu,ryzen 5 2400g,19,Budget
+cpu,ryzen 5 3400g,22,Budget
+cpu,ryzen 5 3500,24,Budget
+cpu,ryzen 5 3600,32,Mid
+cpu,core i5 10400,30,Mid
+cpu,core i5 10400f,30,Mid
+cpu,core i5 10500,32,Mid
+cpu,core i5 10505,32,Mid
+cpu,ryzen 5 5500,34,Mid
+cpu,ryzen 5 5600,40,Mid
+cpu,ryzen 5 8400f,46,Mid
+cpu,core i3 12100,33,Mid
+cpu,core i3 13100,35,Mid
+cpu,core i5 14500,58,High
+cpu,ryzen 7 3700x,44,High
+cpu,ryzen 7 pro 5755g,45,High
+cpu,ryzen 7 9850x3d,78,Enthusiast
+cpu,core ultra 5 225,50,High
+cpu,core ultra 5 250k,62,High
+cpu,core ultra 7 270k,70,Enthusiast
+cpu,ryzen threadripper 1900x,38,High
+gpu,gt 710,3,Entry
+gpu,gtx 1650,20,Budget
+gpu,gtx 1660 super,28,Budget
+gpu,rtx 3050,32,Budget
+gpu,rx 6500 xt,26,Budget
+gpu,rx 6600,38,Mid
+gpu,rtx 4060,45,Mid
+gpu,rx 7600,42,Mid
+gpu,rtx 3060,40,Mid
+gpu,rtx 4060 ti,52,Mid
+gpu,rx 6650 xt,41,Mid
+gpu,rx 6700 xt,50,High
+gpu,rtx 4070,64,High
+gpu,rx 7700 xt,58,High
+gpu,rtx 3070,55,High
+gpu,rtx 4070 super,70,High
+gpu,rx 7800 xt,63,High
+gpu,rtx 4070 ti,75,Enthusiast
+gpu,rtx 4080,85,Enthusiast
+gpu,rx 7900 xt,82,Enthusiast
+gpu,rx 7900 xtx,90,Enthusiast
+gpu,rtx 4090,100,Enthusiast

@@ -1,0 +1,1691 @@
+
+==========================================================================================
+RAW DATASETS
+==========================================================================================
+
+--- case_raw.csv | rows=660 cols=12 size_kb=655.3 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 6.06,
+  "product_id": 1.21,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 620, 'min': 1400.0, 'median': 6800.0, 'max': 86500.0, 'zero_or_neg': 40}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Antec",
+    "bullet_specs": null,
+    "component_type": "case",
+    "image_url": null,
+    "name": "Antec ST10M Micro-ATX Mini Tower Casing",
+    "price_bdt": "1500.0",
+    "product_id": "46361.0",
+    "product_url": "https://www.startech.com.bd/antec-st10m-casing",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MaxGreen",
+    "bullet_specs": null,
+    "component_type": "case",
+    "image_url": null,
+    "name": "MaxGreen Entice G1 M-ATX Mid Tower Casing",
+    "price_bdt": "1500.0",
+    "product_id": "48349.0",
+    "product_url": "https://www.startech.com.bd/maxgreen-entice-g1-casing",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MaxGreen",
+    "bullet_specs": null,
+    "component_type": "case",
+    "image_url": null,
+    "name": "MaxGreen Entice G3 M-ATX Mid Tower Casing",
+    "price_bdt": "1500.0",
+    "product_id": "48357.0",
+    "product_url": "https://www.startech.com.bd/maxgreen-entice-g3-casing",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- cpu_cooler_raw.csv | rows=533 cols=12 size_kb=417.3 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 8.82,
+  "product_id": 0.19,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=1 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 486, 'min': 400.0, 'median': 8500.0, 'max': 60000.0, 'zero_or_neg': 47}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Deepcool",
+    "bullet_specs": null,
+    "component_type": "cpu_cooler",
+    "image_url": null,
+    "name": "Deepcool CK-11509 CPU Cooler",
+    "price_bdt": "400.0",
+    "product_id": "22563.0",
+    "product_url": "https://www.startech.com.bd/deepcool-ck-11509-cpu-cooler",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Deepcool",
+    "bullet_specs": null,
+    "component_type": "cpu_cooler",
+    "image_url": null,
+    "name": "DeepCool ALTA 9 Air CPU Cooler",
+    "price_bdt": "700.0",
+    "product_id": "24197.0",
+    "product_url": "https://www.startech.com.bd/deepcool-alta-9-air-cpu-cooler",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Value-Top",
+    "bullet_specs": null,
+    "component_type": "cpu_cooler",
+    "image_url": null,
+    "name": "Value-Top GLACIO X100 RGB Air CPU Cooler",
+    "price_bdt": "800.0",
+    "product_id": "49158.0",
+    "product_url": "https://www.startech.com.bd/value-top-glacio-x100-rgb-cpu-cooler",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- cpu_raw.csv | rows=120 cols=12 size_kb=86.9 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 5.0,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 114, 'min': 4900.0, 'median': 24200.0, 'max': 86500.0, 'zero_or_neg': 6}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "AMD",
+    "bullet_specs": null,
+    "component_type": "cpu",
+    "image_url": null,
+    "name": "AMD Ryzen 3 2200G Quad-Core Processor With Radeon Vega 8 Graphics",
+    "price_bdt": "4900.0",
+    "product_id": "7217",
+    "product_url": "https://www.startech.com.bd/amd-ryzen-3-2200g-processor",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "AMD",
+    "bullet_specs": null,
+    "component_type": "cpu",
+    "image_url": null,
+    "name": "AMD Athlon PRO 300GE AM4 Socket Desktop Processor with Radeon Vega 3 Graphics (Rebox)",
+    "price_bdt": "5200.0",
+    "product_id": "13313",
+    "product_url": "https://www.startech.com.bd/amd-athlon-pro-300ge-processor",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "AMD",
+    "bullet_specs": null,
+    "component_type": "cpu",
+    "image_url": null,
+    "name": "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics",
+    "price_bdt": "7200.0",
+    "product_id": "7219",
+    "product_url": "https://www.startech.com.bd/amd-ryzen-5-2400g-processor",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- gpu_raw.csv | rows=570 cols=12 size_kb=489.2 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 3.16,
+  "product_id": 0.18,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=1 by_name(name)=1 by_url(product_url)=1
+price: {'col': 'price_bdt', 'non_null': 552, 'min': 1600.0, 'median': 71250.0, 'max': 4600000.0, 'zero_or_neg': 18}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "AFOX",
+    "bullet_specs": null,
+    "component_type": "gpu",
+    "image_url": null,
+    "name": "AFOX NVIDIA GeForce GT 240 1GB GDDR3 Graphics Card",
+    "price_bdt": "5000.0",
+    "product_id": "48617.0",
+    "product_url": "https://www.startech.com.bd/afox-gt-240-1gb-graphics-card",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "AFOX",
+    "bullet_specs": null,
+    "component_type": "gpu",
+    "image_url": null,
+    "name": "AFOX NVIDIA GeForce GT 610 2GB GDDR3 Graphics Card",
+    "price_bdt": "5500.0",
+    "product_id": "48621.0",
+    "product_url": "https://www.startech.com.bd/afox-gt-610-2gb-graphics-card",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MSI",
+    "bullet_specs": null,
+    "component_type": "gpu",
+    "image_url": null,
+    "name": "MSI GT 710 2GD3H LP 2GB DDR3 Gaming Graphic Card",
+    "price_bdt": "5800.0",
+    "product_id": "12352.0",
+    "product_url": "https://www.startech.com.bd/msi-gt-710-2gd3h-lp-graphics-card",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- hdd_raw.csv | rows=122 cols=12 size_kb=53.3 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 5.74,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 115, 'min': 3900.0, 'median': 25000.0, 'max': 108500.0, 'zero_or_neg': 7}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Toshiba",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "Toshiba S300 2TB 5400rpm 3.5\" Surveillance Hard Drive",
+    "price_bdt": "15500.0",
+    "product_id": "18580",
+    "product_url": "https://www.startech.com.bd/toshiba-s300-2tb-surveillance-hard-drive",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Toshiba",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "Toshiba S300 2TB 5400RPM 3.5\" Surveillance Hard Drive (2 Years Warranty)",
+    "price_bdt": "15500.0",
+    "product_id": "50298",
+    "product_url": "https://www.startech.com.bd/toshiba-s300-2tb-5400rpm-hard-drive",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Seagate",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "Seagate Skyhawk 4TB 3.5\" Surveillance HDD",
+    "price_bdt": "22500.0",
+    "product_id": "35476",
+    "product_url": "https://www.startech.com.bd/seagate-skyhawk-4tb-surveillance-hdd",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- motherboard_raw.csv | rows=509 cols=12 size_kb=1973.2 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 6.09,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 478, 'min': 6000.0, 'median': 23750.0, 'max': 199000.0, 'zero_or_neg': 31}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Asus",
+    "bullet_specs": null,
+    "component_type": "motherboard",
+    "image_url": null,
+    "name": "Intel Core i5-7640X Processor & Asus TUF X299 MARK 2 Motherboard Combo",
+    "price_bdt": "50000.0",
+    "product_id": "39261",
+    "product_url": "https://www.startech.com.bd/intel-core-i5-7640x-cpu-asus-tuf-x299-mark-2-motherboard-combo",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Colorful",
+    "bullet_specs": null,
+    "component_type": "motherboard",
+    "image_url": null,
+    "name": "Colorful BATTLE-AX B450M-T M.2 V14 AM4 mATX Motherboard",
+    "price_bdt": "8000.0",
+    "product_id": "47058",
+    "product_url": "https://www.startech.com.bd/colorful-battle-ax-b450m-t-m-2-v14-motherboard",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MSI",
+    "bullet_specs": null,
+    "component_type": "motherboard",
+    "image_url": null,
+    "name": "MSI A520M-A Pro AM4 AMD Micro-ATX Motherboard",
+    "price_bdt": "8300.0",
+    "product_id": "14048",
+    "product_url": "https://www.startech.com.bd/msi-a520m-a-pro-motherboard",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- psu_raw.csv | rows=357 cols=12 size_kb=258.1 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 4.76,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 340, 'min': 1250.0, 'median': 11100.0, 'max': 123000.0, 'zero_or_neg': 17}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "T-WOLF",
+    "bullet_specs": null,
+    "component_type": "psu",
+    "image_url": null,
+    "name": "T-Wolf ATX 350W Power Supply With Cable Black",
+    "price_bdt": "1250.0",
+    "product_id": "48817",
+    "product_url": "https://www.startech.com.bd/t-wolf-atx-350w-power-supply-with-cable",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Value-Top",
+    "bullet_specs": null,
+    "component_type": "psu",
+    "image_url": null,
+    "name": "Value-Top S200i Real 200W Power Supply",
+    "price_bdt": "1250.0",
+    "product_id": "49314",
+    "product_url": "https://www.startech.com.bd/value-top-s200i-200w-power-supply",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "T-WOLF",
+    "bullet_specs": null,
+    "component_type": "psu",
+    "image_url": null,
+    "name": "T-Wolf ATX 350W Grey Power Supply With Cable",
+    "price_bdt": "1300.0",
+    "product_id": "48815",
+    "product_url": "https://www.startech.com.bd/t-wolf-atx-350w-grey-power-supply",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- ram_raw.csv | rows=411 cols=12 size_kb=180.8 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 4.87,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 391, 'min': 1400.0, 'median': 10000.0, 'max': 162000.0, 'zero_or_neg': 20}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "OCPC",
+    "bullet_specs": null,
+    "component_type": "ram",
+    "image_url": null,
+    "name": "OCPC VS 8GB DDR3 1600MHz Desktop RAM",
+    "price_bdt": "3400.0",
+    "product_id": "49079",
+    "product_url": "https://www.startech.com.bd/ocpc-vs-8gb-ddr3-ram",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "bullet_specs": null,
+    "component_type": "ram",
+    "image_url": null,
+    "name": "Netac Basic DDR3 8GB 1600MHZ Desktop RAM",
+    "price_bdt": "3900.0",
+    "product_id": "27797",
+    "product_url": "https://www.startech.com.bd/netac-basic-ddr3-8gb-1600mhz-desktop-ram",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "bullet_specs": null,
+    "component_type": "ram",
+    "image_url": null,
+    "name": "Netac Basic 4GB DDR4 2666MHZ Desktop RAM",
+    "price_bdt": "3950.0",
+    "product_id": "27782",
+    "product_url": "https://www.startech.com.bd/netac-basic-4gb-ddr4-2666mhz-desktop-ram",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- ssd_raw.csv | rows=419 cols=12 size_kb=263.3 ---
+columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "bullet_specs": "float64",
+  "component_type": "str",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_id": "int64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "spec_raw_json": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "bullet_specs": 100.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 3.82,
+  "product_id": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "spec_raw_json": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 403, 'min': 1500.0, 'median': 9350.0, 'max': 117000.0, 'zero_or_neg': 16}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Twinmos",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "TwinMOS H2 Ultra 512GB SATA III SSD",
+    "price_bdt": "9200.0",
+    "product_id": "15089",
+    "product_url": "https://www.startech.com.bd/twinmos-h2-ultra-512gb-ssd",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "BIOSTAR",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "Biostar S160 128GB 2.5-inch SATAIII SSD",
+    "price_bdt": "2899.0",
+    "product_id": "50214",
+    "product_url": "https://www.startech.com.bd/biostar-s160-128gb-ssd",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "bullet_specs": null,
+    "component_type": "storage",
+    "image_url": null,
+    "name": "Netac SA500 128GB 2.5-inch SATAIII SSD",
+    "price_bdt": "3400.0",
+    "product_id": "25980",
+    "product_url": "https://www.startech.com.bd/netac-sa500-128-gb-ssd",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+==========================================================================================
+PROCESSED DATASETS
+==========================================================================================
+
+--- all_parts.csv | rows=3499 cols=55 size_kb=845.1 ---
+columns: ['availability', 'base_clock_ghz', 'board_partner', 'boost_clock_ghz', 'brand', 'capacity_gb', 'chipset', 'component_type', 'cooler_type', 'cores', 'efficiency_rating', 'fan_size_mm', 'form_factor', 'form_factor_support', 'generation', 'has_igpu', 'image_url', 'included_fans', 'interface', 'kit_config', 'l2_cache_mb', 'l3_cache_mb', 'length_mm', 'm2_slots', 'max_gpu_length_mm', 'max_memory_gb', 'memory_gb', 'memory_max_speed_mhz', 'memory_slots', 'memory_type', 'model', 'modular_type', 'name', 'pcie_version', 'performance_score', 'price_bdt', 'product_url', 'psu_included', 'radiator_size_mm', 'read_speed_mbps', 'recommended_psu_w', 'regular_price_bdt', 'rgb', 'series', 'socket', 'socket_compatibility', 'source_site', 'speed_mhz', 'storage_type', 'tdp_rating_w', 'tdp_w', 'threads', 'tier_label', 'wattage', 'wifi_builtin']
+dtypes: {
+  "availability": "str",
+  "base_clock_ghz": "float64",
+  "board_partner": "str",
+  "boost_clock_ghz": "float64",
+  "brand": "str",
+  "capacity_gb": "float64",
+  "chipset": "str",
+  "component_type": "str",
+  "cooler_type": "str",
+  "cores": "float64",
+  "efficiency_rating": "str",
+  "fan_size_mm": "float64",
+  "form_factor": "str",
+  "form_factor_support": "str",
+  "generation": "float64",
+  "has_igpu": "object",
+  "image_url": "float64",
+  "included_fans": "float64",
+  "interface": "str",
+  "kit_config": "str",
+  "l2_cache_mb": "float64",
+  "l3_cache_mb": "float64",
+  "length_mm": "float64",
+  "m2_slots": "float64",
+  "max_gpu_length_mm": "float64",
+  "max_memory_gb": "float64",
+  "memory_gb": "float64",
+  "memory_max_speed_mhz": "float64",
+  "memory_slots": "float64",
+  "memory_type": "str",
+  "model": "str",
+  "modular_type": "str",
+  "name": "str",
+  "pcie_version": "float64",
+  "performance_score": "float64",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "psu_included": "object",
+  "radiator_size_mm": "float64",
+  "read_speed_mbps": "float64",
+  "recommended_psu_w": "float64",
+  "regular_price_bdt": "float64",
+  "rgb": "object",
+  "series": "str",
+  "socket": "str",
+  "socket_compatibility": "str",
+  "source_site": "str",
+  "speed_mhz": "float64",
+  "storage_type": "str",
+  "tdp_rating_w": "float64",
+  "tdp_w": "float64",
+  "threads": "float64",
+  "tier_label": "str",
+  "wattage": "float64",
+  "wifi_builtin": "object"
+}
+missing_pct: {
+  "availability": 0.0,
+  "base_clock_ghz": 98.14,
+  "board_partner": 0.0,
+  "boost_clock_ghz": 97.03,
+  "brand": 0.0,
+  "capacity_gb": 74.02,
+  "chipset": 0.0,
+  "component_type": 0.0,
+  "cooler_type": 0.0,
+  "cores": 96.74,
+  "efficiency_rating": 0.0,
+  "fan_size_mm": 86.65,
+  "form_factor": 0.0,
+  "form_factor_support": 0.0,
+  "generation": 98.54,
+  "has_igpu": 0.0,
+  "image_url": 100.0,
+  "included_fans": 100.0,
+  "interface": 0.0,
+  "kit_config": 0.0,
+  "l2_cache_mb": 100.0,
+  "l3_cache_mb": 100.0,
+  "length_mm": 98.54,
+  "m2_slots": 86.82,
+  "max_gpu_length_mm": 99.57,
+  "max_memory_gb": 96.66,
+  "memory_gb": 84.22,
+  "memory_max_speed_mhz": 98.34,
+  "memory_slots": 90.03,
+  "memory_type": 0.0,
+  "model": 0.0,
+  "modular_type": 0.0,
+  "name": 0.0,
+  "pcie_version": 86.65,
+  "performance_score": 94.08,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "psu_included": 0.0,
+  "radiator_size_mm": 97.4,
+  "read_speed_mbps": 95.46,
+  "recommended_psu_w": 86.6,
+  "regular_price_bdt": 100.0,
+  "rgb": 0.0,
+  "series": 0.0,
+  "socket": 0.0,
+  "socket_compatibility": 0.0,
+  "source_site": 0.0,
+  "speed_mhz": 88.83,
+  "storage_type": 0.0,
+  "tdp_rating_w": 99.54,
+  "tdp_w": 96.6,
+  "threads": 96.77,
+  "tier_label": 0.0,
+  "wattage": 90.65,
+  "wifi_builtin": 0.0
+}
+dups: exact=1 by_name(name)=2 by_url(product_url)=1
+price: {'col': 'price_bdt', 'non_null': 3499, 'min': 400.0, 'median': 13800.0, 'max': 4600000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": null,
+    "board_partner": null,
+    "boost_clock_ghz": "3.7",
+    "brand": "AMD",
+    "capacity_gb": null,
+    "chipset": null,
+    "component_type": "cpu",
+    "cooler_type": null,
+    "cores": "4.0",
+    "efficiency_rating": null,
+    "fan_size_mm": null
+  },
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": "3.4",
+    "board_partner": null,
+    "boost_clock_ghz": null,
+    "brand": "AMD",
+    "capacity_gb": null,
+    "chipset": null,
+    "component_type": "cpu",
+    "cooler_type": null,
+    "cores": "2.0",
+    "efficiency_rating": null,
+    "fan_size_mm": null
+  },
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": null,
+    "board_partner": null,
+    "boost_clock_ghz": "3.9",
+    "brand": "AMD",
+    "capacity_gb": null,
+    "chipset": null,
+    "component_type": "cpu",
+    "cooler_type": null,
+    "cores": "4.0",
+    "efficiency_rating": null,
+    "fan_size_mm": null
+  }
+]
+value_peek_subset: {
+  "has_igpu": [
+    "True",
+    "False"
+  ],
+  "psu_included": [
+    "False",
+    "True"
+  ],
+  "rgb": [
+    "False",
+    "True"
+  ],
+  "wifi_builtin": [
+    "False",
+    "True"
+  ]
+}
+
+--- case_processed.csv | rows=620 cols=13 size_kb=120.5 ---
+columns: ['availability', 'brand', 'component_type', 'form_factor_support', 'image_url', 'included_fans', 'max_gpu_length_mm', 'name', 'price_bdt', 'product_url', 'psu_included', 'regular_price_bdt', 'source_site']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "component_type": "str",
+  "form_factor_support": "str",
+  "image_url": "float64",
+  "included_fans": "float64",
+  "max_gpu_length_mm": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "psu_included": "bool",
+  "regular_price_bdt": "float64",
+  "source_site": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "component_type": 0.0,
+  "form_factor_support": 0.0,
+  "image_url": 100.0,
+  "included_fans": 100.0,
+  "max_gpu_length_mm": 97.58,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "psu_included": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 620, 'min': 1400.0, 'median': 6800.0, 'max': 86500.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Antec",
+    "component_type": "case",
+    "form_factor_support": "ITX, MICRO-ATX",
+    "image_url": null,
+    "included_fans": null,
+    "max_gpu_length_mm": null,
+    "name": "Antec ST10M Micro-ATX Mini Tower Casing",
+    "price_bdt": "1500.0",
+    "product_url": "https://www.startech.com.bd/antec-st10m-casing",
+    "psu_included": "False",
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MaxGreen",
+    "component_type": "case",
+    "form_factor_support": "ATX",
+    "image_url": null,
+    "included_fans": null,
+    "max_gpu_length_mm": null,
+    "name": "MaxGreen Entice G1 M-ATX Mid Tower Casing",
+    "price_bdt": "1500.0",
+    "product_url": "https://www.startech.com.bd/maxgreen-entice-g1-casing",
+    "psu_included": "False",
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MaxGreen",
+    "component_type": "case",
+    "form_factor_support": "ATX",
+    "image_url": null,
+    "included_fans": null,
+    "max_gpu_length_mm": null,
+    "name": "MaxGreen Entice G3 M-ATX Mid Tower Casing",
+    "price_bdt": "1500.0",
+    "product_url": "https://www.startech.com.bd/maxgreen-entice-g3-casing",
+    "psu_included": "False",
+    "regular_price_bdt": null
+  }
+]
+value_peek_subset: {}
+
+--- cpu_cooler_processed.csv | rows=486 cols=14 size_kb=104.1 ---
+columns: ['availability', 'brand', 'component_type', 'cooler_type', 'fan_size_mm', 'image_url', 'name', 'price_bdt', 'product_url', 'radiator_size_mm', 'regular_price_bdt', 'socket_compatibility', 'source_site', 'tdp_rating_w']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "component_type": "str",
+  "cooler_type": "str",
+  "fan_size_mm": "float64",
+  "image_url": "float64",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "radiator_size_mm": "float64",
+  "regular_price_bdt": "float64",
+  "socket_compatibility": "str",
+  "source_site": "str",
+  "tdp_rating_w": "float64"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "component_type": 0.0,
+  "cooler_type": 0.0,
+  "fan_size_mm": 3.91,
+  "image_url": 100.0,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "radiator_size_mm": 81.28,
+  "regular_price_bdt": 100.0,
+  "socket_compatibility": 0.0,
+  "source_site": 0.0,
+  "tdp_rating_w": 96.71
+}
+dups: exact=0 by_name(name)=1 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 486, 'min': 400.0, 'median': 8500.0, 'max': 60000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Deepcool",
+    "component_type": "cpu_cooler",
+    "cooler_type": "Air",
+    "fan_size_mm": "56.0",
+    "image_url": null,
+    "name": "Deepcool CK-11509 CPU Cooler",
+    "price_bdt": "400.0",
+    "product_url": "https://www.startech.com.bd/deepcool-ck-11509-cpu-cooler",
+    "radiator_size_mm": null,
+    "regular_price_bdt": null,
+    "socket_compatibility": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Deepcool",
+    "component_type": "cpu_cooler",
+    "cooler_type": "Air",
+    "fan_size_mm": "25.0",
+    "image_url": null,
+    "name": "DeepCool ALTA 9 Air CPU Cooler",
+    "price_bdt": "700.0",
+    "product_url": "https://www.startech.com.bd/deepcool-alta-9-air-cpu-cooler",
+    "radiator_size_mm": null,
+    "regular_price_bdt": null,
+    "socket_compatibility": "LGA1700, LGA1851"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Value-Top",
+    "component_type": "cpu_cooler",
+    "cooler_type": "Air",
+    "fan_size_mm": "132.0",
+    "image_url": null,
+    "name": "Value-Top GLACIO X100 RGB Air CPU Cooler",
+    "price_bdt": "800.0",
+    "product_url": "https://www.startech.com.bd/value-top-glacio-x100-rgb-cpu-cooler",
+    "radiator_size_mm": null,
+    "regular_price_bdt": null,
+    "socket_compatibility": "AM4, AM5"
+  }
+]
+value_peek_subset: {}
+
+--- cpu_processed.csv | rows=114 cols=24 size_kb=22.5 ---
+columns: ['availability', 'base_clock_ghz', 'boost_clock_ghz', 'brand', 'component_type', 'cores', 'generation', 'has_igpu', 'image_url', 'l2_cache_mb', 'l3_cache_mb', 'memory_max_speed_mhz', 'memory_type', 'name', 'performance_score', 'price_bdt', 'product_url', 'regular_price_bdt', 'series', 'socket', 'source_site', 'tdp_w', 'threads', 'tier_label']
+dtypes: {
+  "availability": "str",
+  "base_clock_ghz": "float64",
+  "boost_clock_ghz": "float64",
+  "brand": "str",
+  "component_type": "str",
+  "cores": "int64",
+  "generation": "float64",
+  "has_igpu": "bool",
+  "image_url": "float64",
+  "l2_cache_mb": "float64",
+  "l3_cache_mb": "float64",
+  "memory_max_speed_mhz": "float64",
+  "memory_type": "str",
+  "name": "str",
+  "performance_score": "float64",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "series": "str",
+  "socket": "str",
+  "source_site": "str",
+  "tdp_w": "float64",
+  "threads": "float64",
+  "tier_label": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "base_clock_ghz": 42.98,
+  "boost_clock_ghz": 8.77,
+  "brand": 0.0,
+  "component_type": 0.0,
+  "cores": 0.0,
+  "generation": 55.26,
+  "has_igpu": 0.0,
+  "image_url": 100.0,
+  "l2_cache_mb": 100.0,
+  "l3_cache_mb": 100.0,
+  "memory_max_speed_mhz": 49.12,
+  "memory_type": 0.0,
+  "name": 0.0,
+  "performance_score": 66.67,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "series": 0.0,
+  "socket": 0.0,
+  "source_site": 0.0,
+  "tdp_w": 6.14,
+  "threads": 0.88,
+  "tier_label": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 114, 'min': 4900.0, 'median': 24200.0, 'max': 86500.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": null,
+    "boost_clock_ghz": "3.7",
+    "brand": "AMD",
+    "component_type": "cpu",
+    "cores": "4",
+    "generation": null,
+    "has_igpu": "True",
+    "image_url": null,
+    "l2_cache_mb": null,
+    "l3_cache_mb": null,
+    "memory_max_speed_mhz": "1100.0"
+  },
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": "3.4",
+    "boost_clock_ghz": null,
+    "brand": "AMD",
+    "component_type": "cpu",
+    "cores": "2",
+    "generation": null,
+    "has_igpu": "True",
+    "image_url": null,
+    "l2_cache_mb": null,
+    "l3_cache_mb": null,
+    "memory_max_speed_mhz": "2667.0"
+  },
+  {
+    "availability": "In Stock",
+    "base_clock_ghz": null,
+    "boost_clock_ghz": "3.9",
+    "brand": "AMD",
+    "component_type": "cpu",
+    "cores": "4",
+    "generation": null,
+    "has_igpu": "False",
+    "image_url": null,
+    "l2_cache_mb": null,
+    "l3_cache_mb": null,
+    "memory_max_speed_mhz": "1250.0"
+  }
+]
+value_peek_subset: {}
+
+--- gpu_processed.csv | rows=552 cols=19 size_kb=125.4 ---
+columns: ['availability', 'board_partner', 'brand', 'component_type', 'image_url', 'length_mm', 'memory_gb', 'memory_type', 'model', 'name', 'pcie_version', 'performance_score', 'price_bdt', 'product_url', 'recommended_psu_w', 'regular_price_bdt', 'source_site', 'tdp_w', 'tier_label']
+dtypes: {
+  "availability": "str",
+  "board_partner": "str",
+  "brand": "str",
+  "component_type": "str",
+  "image_url": "float64",
+  "length_mm": "float64",
+  "memory_gb": "int64",
+  "memory_type": "str",
+  "model": "str",
+  "name": "str",
+  "pcie_version": "float64",
+  "performance_score": "float64",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "recommended_psu_w": "float64",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "tdp_w": "float64",
+  "tier_label": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "board_partner": 0.0,
+  "brand": 0.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "length_mm": 90.76,
+  "memory_gb": 0.0,
+  "memory_type": 0.0,
+  "model": 0.0,
+  "name": 0.0,
+  "pcie_version": 97.83,
+  "performance_score": 69.38,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "recommended_psu_w": 15.04,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "tdp_w": 97.83,
+  "tier_label": 0.0
+}
+dups: exact=1 by_name(name)=1 by_url(product_url)=1
+price: {'col': 'price_bdt', 'non_null': 552, 'min': 1600.0, 'median': 71250.0, 'max': 4600000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "board_partner": "AFOX",
+    "brand": "AFOX",
+    "component_type": "gpu",
+    "image_url": null,
+    "length_mm": null,
+    "memory_gb": "1",
+    "memory_type": "GDDR3",
+    "model": null,
+    "name": "AFOX NVIDIA GeForce GT 240 1GB GDDR3 Graphics Card",
+    "pcie_version": null,
+    "performance_score": null
+  },
+  {
+    "availability": "In Stock",
+    "board_partner": "AFOX",
+    "brand": "AFOX",
+    "component_type": "gpu",
+    "image_url": null,
+    "length_mm": null,
+    "memory_gb": "2",
+    "memory_type": "GDDR3",
+    "model": null,
+    "name": "AFOX NVIDIA GeForce GT 610 2GB GDDR3 Graphics Card",
+    "pcie_version": null,
+    "performance_score": null
+  },
+  {
+    "availability": "In Stock",
+    "board_partner": "MSI",
+    "brand": "MSI",
+    "component_type": "gpu",
+    "image_url": null,
+    "length_mm": null,
+    "memory_gb": "2",
+    "memory_type": null,
+    "model": null,
+    "name": "MSI GT 710 2GD3H LP 2GB DDR3 Gaming Graphic Card",
+    "pcie_version": null,
+    "performance_score": "3.0"
+  }
+]
+value_peek_subset: {}
+
+--- hdd_processed.csv | rows=115 cols=14 size_kb=22.1 ---
+columns: ['availability', 'brand', 'capacity_gb', 'component_type', 'form_factor', 'image_url', 'interface', 'name', 'price_bdt', 'product_url', 'read_speed_mbps', 'regular_price_bdt', 'source_site', 'storage_type']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "capacity_gb": "int64",
+  "component_type": "str",
+  "form_factor": "str",
+  "image_url": "float64",
+  "interface": "str",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "read_speed_mbps": "float64",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "storage_type": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "capacity_gb": 0.0,
+  "component_type": 0.0,
+  "form_factor": 0.0,
+  "image_url": 100.0,
+  "interface": 0.0,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "read_speed_mbps": 98.26,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "storage_type": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 115, 'min': 3900.0, 'median': 25000.0, 'max': 108500.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Toshiba",
+    "capacity_gb": "2048",
+    "component_type": "storage",
+    "form_factor": "3.5\"",
+    "image_url": null,
+    "interface": "SATA",
+    "name": "Toshiba S300 2TB 5400rpm 3.5\" Surveillance Hard Drive",
+    "price_bdt": "15500.0",
+    "product_url": "https://www.startech.com.bd/toshiba-s300-2tb-surveillance-hard-drive",
+    "read_speed_mbps": null,
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Toshiba",
+    "capacity_gb": "2048",
+    "component_type": "storage",
+    "form_factor": "3.5\"",
+    "image_url": null,
+    "interface": "SATA",
+    "name": "Toshiba S300 2TB 5400RPM 3.5\" Surveillance Hard Drive (2 Years Warranty)",
+    "price_bdt": "15500.0",
+    "product_url": "https://www.startech.com.bd/toshiba-s300-2tb-5400rpm-hard-drive",
+    "read_speed_mbps": null,
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Seagate",
+    "capacity_gb": "4096",
+    "component_type": "storage",
+    "form_factor": "3.5\"",
+    "image_url": null,
+    "interface": "SATA",
+    "name": "Seagate Skyhawk 4TB 3.5\" Surveillance HDD",
+    "price_bdt": "22500.0",
+    "product_url": "https://www.startech.com.bd/seagate-skyhawk-4tb-surveillance-hdd",
+    "read_speed_mbps": null,
+    "regular_price_bdt": null
+  }
+]
+value_peek_subset: {}
+
+--- motherboard_processed.csv | rows=478 cols=18 size_kb=98.4 ---
+columns: ['availability', 'brand', 'chipset', 'component_type', 'form_factor', 'image_url', 'm2_slots', 'max_memory_gb', 'memory_slots', 'memory_type', 'name', 'pcie_version', 'price_bdt', 'product_url', 'regular_price_bdt', 'socket', 'source_site', 'wifi_builtin']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "chipset": "str",
+  "component_type": "str",
+  "form_factor": "str",
+  "image_url": "float64",
+  "m2_slots": "float64",
+  "max_memory_gb": "float64",
+  "memory_slots": "float64",
+  "memory_type": "str",
+  "name": "str",
+  "pcie_version": "float64",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "socket": "str",
+  "source_site": "str",
+  "wifi_builtin": "bool"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "chipset": 0.0,
+  "component_type": 0.0,
+  "form_factor": 0.0,
+  "image_url": 100.0,
+  "m2_slots": 3.56,
+  "max_memory_gb": 75.52,
+  "memory_slots": 26.99,
+  "memory_type": 0.0,
+  "name": 0.0,
+  "pcie_version": 4.81,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "socket": 0.0,
+  "source_site": 0.0,
+  "wifi_builtin": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 478, 'min': 6000.0, 'median': 23750.0, 'max': 199000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Asus",
+    "chipset": "X299",
+    "component_type": "motherboard",
+    "form_factor": null,
+    "image_url": null,
+    "m2_slots": null,
+    "max_memory_gb": null,
+    "memory_slots": null,
+    "memory_type": null,
+    "name": "Intel Core i5-7640X Processor & Asus TUF X299 MARK 2 Motherboard Combo",
+    "pcie_version": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Colorful",
+    "chipset": "B450M",
+    "component_type": "motherboard",
+    "form_factor": "MICRO-ATX",
+    "image_url": null,
+    "m2_slots": "1.0",
+    "max_memory_gb": "64.0",
+    "memory_slots": "2.0",
+    "memory_type": "DDR4",
+    "name": "Colorful BATTLE-AX B450M-T M.2 V14 AM4 mATX Motherboard",
+    "pcie_version": "3.0"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "MSI",
+    "chipset": "A520M",
+    "component_type": "motherboard",
+    "form_factor": "MICRO-ATX",
+    "image_url": null,
+    "m2_slots": "1.0",
+    "max_memory_gb": null,
+    "memory_slots": "4.0",
+    "memory_type": "DDR4",
+    "name": "MSI A520M-A Pro AM4 AMD Micro-ATX Motherboard",
+    "pcie_version": "3.0"
+  }
+]
+value_peek_subset: {}
+
+--- psu_processed.csv | rows=340 cols=13 size_kb=68.9 ---
+columns: ['availability', 'brand', 'component_type', 'efficiency_rating', 'form_factor', 'image_url', 'modular_type', 'name', 'price_bdt', 'product_url', 'regular_price_bdt', 'source_site', 'wattage']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "component_type": "str",
+  "efficiency_rating": "str",
+  "form_factor": "str",
+  "image_url": "float64",
+  "modular_type": "str",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "wattage": "float64"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "component_type": 0.0,
+  "efficiency_rating": 0.0,
+  "form_factor": 0.0,
+  "image_url": 100.0,
+  "modular_type": 0.0,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "wattage": 3.82
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 340, 'min': 1250.0, 'median': 11100.0, 'max': 123000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "T-WOLF",
+    "component_type": "psu",
+    "efficiency_rating": null,
+    "form_factor": "ATX",
+    "image_url": null,
+    "modular_type": null,
+    "name": "T-Wolf ATX 350W Power Supply With Cable Black",
+    "price_bdt": "1250.0",
+    "product_url": "https://www.startech.com.bd/t-wolf-atx-350w-power-supply-with-cable",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Value-Top",
+    "component_type": "psu",
+    "efficiency_rating": null,
+    "form_factor": null,
+    "image_url": null,
+    "modular_type": null,
+    "name": "Value-Top S200i Real 200W Power Supply",
+    "price_bdt": "1250.0",
+    "product_url": "https://www.startech.com.bd/value-top-s200i-200w-power-supply",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "T-WOLF",
+    "component_type": "psu",
+    "efficiency_rating": null,
+    "form_factor": "ATX",
+    "image_url": null,
+    "modular_type": null,
+    "name": "T-Wolf ATX 350W Grey Power Supply With Cable",
+    "price_bdt": "1300.0",
+    "product_url": "https://www.startech.com.bd/t-wolf-atx-350w-grey-power-supply",
+    "regular_price_bdt": null,
+    "source_site": "startech.com.bd"
+  }
+]
+value_peek_subset: {}
+
+--- ram_processed.csv | rows=391 cols=14 size_kb=75.9 ---
+columns: ['availability', 'brand', 'capacity_gb', 'component_type', 'image_url', 'kit_config', 'memory_type', 'name', 'price_bdt', 'product_url', 'regular_price_bdt', 'rgb', 'source_site', 'speed_mhz']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "capacity_gb": "int64",
+  "component_type": "str",
+  "image_url": "float64",
+  "kit_config": "str",
+  "memory_type": "str",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "regular_price_bdt": "float64",
+  "rgb": "bool",
+  "source_site": "str",
+  "speed_mhz": "int64"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "capacity_gb": 0.0,
+  "component_type": 0.0,
+  "image_url": 100.0,
+  "kit_config": 0.0,
+  "memory_type": 0.0,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "regular_price_bdt": 100.0,
+  "rgb": 0.0,
+  "source_site": 0.0,
+  "speed_mhz": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 391, 'min': 1400.0, 'median': 10000.0, 'max': 162000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "OCPC",
+    "capacity_gb": "8",
+    "component_type": "ram",
+    "image_url": null,
+    "kit_config": "1x8GB",
+    "memory_type": "DDR3",
+    "name": "OCPC VS 8GB DDR3 1600MHz Desktop RAM",
+    "price_bdt": "3400.0",
+    "product_url": "https://www.startech.com.bd/ocpc-vs-8gb-ddr3-ram",
+    "regular_price_bdt": null,
+    "rgb": "False"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "capacity_gb": "8",
+    "component_type": "ram",
+    "image_url": null,
+    "kit_config": "1x8GB",
+    "memory_type": "DDR3",
+    "name": "Netac Basic DDR3 8GB 1600MHZ Desktop RAM",
+    "price_bdt": "3900.0",
+    "product_url": "https://www.startech.com.bd/netac-basic-ddr3-8gb-1600mhz-desktop-ram",
+    "regular_price_bdt": null,
+    "rgb": "False"
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "capacity_gb": "4",
+    "component_type": "ram",
+    "image_url": null,
+    "kit_config": "1x4GB",
+    "memory_type": "DDR4",
+    "name": "Netac Basic 4GB DDR4 2666MHZ Desktop RAM",
+    "price_bdt": "3950.0",
+    "product_url": "https://www.startech.com.bd/netac-basic-4gb-ddr4-2666mhz-desktop-ram",
+    "regular_price_bdt": null,
+    "rgb": "False"
+  }
+]
+value_peek_subset: {}
+
+--- ssd_processed.csv | rows=403 cols=14 size_kb=73.0 ---
+columns: ['availability', 'brand', 'capacity_gb', 'component_type', 'form_factor', 'image_url', 'interface', 'name', 'price_bdt', 'product_url', 'read_speed_mbps', 'regular_price_bdt', 'source_site', 'storage_type']
+dtypes: {
+  "availability": "str",
+  "brand": "str",
+  "capacity_gb": "int64",
+  "component_type": "str",
+  "form_factor": "str",
+  "image_url": "float64",
+  "interface": "str",
+  "name": "str",
+  "price_bdt": "float64",
+  "product_url": "str",
+  "read_speed_mbps": "float64",
+  "regular_price_bdt": "float64",
+  "source_site": "str",
+  "storage_type": "str"
+}
+missing_pct: {
+  "availability": 0.0,
+  "brand": 0.0,
+  "capacity_gb": 0.0,
+  "component_type": 0.0,
+  "form_factor": 0.0,
+  "image_url": 100.0,
+  "interface": 0.0,
+  "name": 0.0,
+  "price_bdt": 0.0,
+  "product_url": 0.0,
+  "read_speed_mbps": 61.04,
+  "regular_price_bdt": 100.0,
+  "source_site": 0.0,
+  "storage_type": 0.0
+}
+dups: exact=0 by_name(name)=0 by_url(product_url)=0
+price: {'col': 'price_bdt', 'non_null': 403, 'min': 1500.0, 'median': 9350.0, 'max': 117000.0, 'zero_or_neg': 0}
+samples: [
+  {
+    "availability": "In Stock",
+    "brand": "Twinmos",
+    "capacity_gb": "512",
+    "component_type": "storage",
+    "form_factor": null,
+    "image_url": null,
+    "interface": "SATA III",
+    "name": "TwinMOS H2 Ultra 512GB SATA III SSD",
+    "price_bdt": "9200.0",
+    "product_url": "https://www.startech.com.bd/twinmos-h2-ultra-512gb-ssd",
+    "read_speed_mbps": "580.0",
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "BIOSTAR",
+    "capacity_gb": "128",
+    "component_type": "storage",
+    "form_factor": "2.5\"",
+    "image_url": null,
+    "interface": "SATAIII",
+    "name": "Biostar S160 128GB 2.5-inch SATAIII SSD",
+    "price_bdt": "2899.0",
+    "product_url": "https://www.startech.com.bd/biostar-s160-128gb-ssd",
+    "read_speed_mbps": null,
+    "regular_price_bdt": null
+  },
+  {
+    "availability": "In Stock",
+    "brand": "Netac",
+    "capacity_gb": "128",
+    "component_type": "storage",
+    "form_factor": "2.5\"",
+    "image_url": null,
+    "interface": "SATAIII",
+    "name": "Netac SA500 128GB 2.5-inch SATAIII SSD",
+    "price_bdt": "3400.0",
+    "product_url": "https://www.startech.com.bd/netac-sa500-128-gb-ssd",
+    "read_speed_mbps": null,
+    "regular_price_bdt": null
+  }
+]
+value_peek_subset: {}
+
+==========================================================================================
+BENCHMARK REFERENCE
+==========================================================================================
+
+--- benchmark_reference.csv | rows=51 cols=4 size_kb=1.3 ---
+columns: ['category', 'model_key', 'performance_score', 'tier_label']
+dtypes: {
+  "category": "str",
+  "model_key": "str",
+  "performance_score": "int64",
+  "tier_label": "str"
+}
+missing_pct: {
+  "category": 0.0,
+  "model_key": 0.0,
+  "performance_score": 0.0,
+  "tier_label": 0.0
+}
+dups: exact=0 by_name(None)=None by_url(None)=None
+price: None
+samples: [
+  {
+    "category": "cpu",
+    "model_key": "pentium gold g6400",
+    "performance_score": "8",
+    "tier_label": "Entry"
+  },
+  {
+    "category": "cpu",
+    "model_key": "pentium gold g6405",
+    "performance_score": "9",
+    "tier_label": "Entry"
+  },
+  {
+    "category": "cpu",
+    "model_key": "athlon pro 300ge",
+    "performance_score": "10",
+    "tier_label": "Entry"
+  }
+]
+value_peek_subset: {}
+
+==========================================================================================
+RAW vs PROCESSED ROW COUNTS
+==========================================================================================
+case: raw=660 processed=620
+cpu: raw=120 processed=114
+cpu_cooler: raw=533 processed=486
+gpu: raw=570 processed=552
+hdd: raw=122 processed=115
+motherboard: raw=509 processed=478
+psu: raw=357 processed=340
+ram: raw=411 processed=391
+ssd: raw=419 processed=403

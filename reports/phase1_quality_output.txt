@@ -1,0 +1,470 @@
+=== CPU PROCESSED ===
+rows=114 cols=['availability', 'base_clock_ghz', 'boost_clock_ghz', 'brand', 'component_type', 'cores', 'generation', 'has_igpu', 'image_url', 'l2_cache_mb', 'l3_cache_mb', 'memory_max_speed_mhz', 'memory_type', 'name', 'performance_score', 'price_bdt', 'product_url', 'regular_price_bdt', 'series', 'socket', 'source_site', 'tdp_w', 'threads', 'tier_label']
+  brand: miss=0.0% dtype=str sample=['AMD', 'Intel']
+  series: miss=0.0% dtype=str sample=['Ryzen 3', 'Athlon', 'Ryzen 5', 'Core i3', 'Pentium', 'RYZEN 5', 'Threadripper', 'Core i5', 'Ryzen 7', 'Core Ultra 5']
+  generation: miss=55.26% dtype=float64 sample=['10.0', '12.0', '11.0', '14.0', '13.0', '5.0']
+  socket: miss=95.61% dtype=str sample=['AM4', 'AM5']
+  cores: miss=0.0% dtype=int64 sample=['4', '2', '6', '8', '10', '14', '18', '12', '16', '20']
+  threads: miss=0.88% dtype=float64 sample=['4.0', '8.0', '6.0', '16.0', '12.0', '10.0', '20.0', '14.0', '18.0', '24.0']
+  base_clock_ghz: miss=42.98% dtype=float64 sample=['3.4', '3.6', '3.8', '2.9', '4.2', '3.5', '3.7', '2.5', '4.7', '3.9']
+  boost_clock_ghz: miss=8.77% dtype=float64 sample=['3.7', '3.9', '4.3', '4.0', '4.1', '4.2', '4.7', '4.5', '4.6', '4.4']
+  tdp_w: miss=6.14% dtype=float64 sample=['65.0', '35.0', '58.0', '180.0', '60.0', '125.0', '110.0', '105.0', '148.0', '112.0']
+  has_igpu: miss=0.0% dtype=bool sample=['True', 'False']
+  memory_type: miss=3.51% dtype=str sample=['DDR4', 'DDR5']
+  memory_max_speed_mhz: miss=49.12% dtype=float64 sample=['1100.0', '2667.0', '1250.0', '1400.0', '3200.0', '1900.0', '2800.0', '2200.0', '5200.0', '2000.0']
+  performance_score: miss=66.67% dtype=float64 sample=['12.0', '10.0', '19.0', '18.0', '8.0', '9.0', '15.0', '24.0', '22.0', '20.0']
+  price_bdt: miss=0.0% dtype=float64 sample=['4900.0', '5200.0', '7200.0', '7300.0', '7800.0', '8650.0', '9500.0', '10000.0', '10500.0', '10600.0']
+  availability: miss=0.0% dtype=str sample=['In Stock', 'Out Of Stock', 'Up Coming']
+  name samples: ['AMD Ryzen 3 2200G Quad-Core Processor With Radeon Vega 8 Graphics', 'AMD Athlon PRO 300GE AM4 Socket Desktop Processor with Radeon Vega 3 Graphics (Rebox)', 'AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics', 'Intel 10th Gen Core i3 10100F Processor', 'Intel Pentium Gold G6400 10th gen Coffee Lake Processor']
+  socket value_counts:
+socket
+NaN    109
+AM4      3
+AM5      2
+  memory_type value_counts:
+memory_type
+DDR5    64
+DDR4    46
+NaN      4
+  brand value_counts:
+brand
+Intel    60
+AMD      54
+
+=== MOTHERBOARD PROCESSED ===
+rows=478 cols=['availability', 'brand', 'chipset', 'component_type', 'form_factor', 'image_url', 'm2_slots', 'max_memory_gb', 'memory_slots', 'memory_type', 'name', 'pcie_version', 'price_bdt', 'product_url', 'regular_price_bdt', 'socket', 'source_site', 'wifi_builtin']
+  brand: miss=0.0% dtype=str sample=['Asus', 'Colorful', 'MSI', 'GIGABYTE', 'ASRock', 'ASROCK', 'Gigabyte', 'ASUS', 'Asrock']
+  socket: miss=2.93% dtype=str sample=['AM4', 'LGA1150', 'LGA1151', 'LGA1700', 'LGA1200', 'AM5', 'LGA1851']
+  chipset: miss=1.67% dtype=str sample=['X299', 'B450M', 'A520M', 'H310M', 'H610M', 'H410M', 'H510M', 'B550M', 'H110M', 'A620M', 'H810M', 'B650M']
+  form_factor: miss=1.26% dtype=str sample=['MICRO-ATX', 'ATX', 'MINI-ITX', 'E-ATX', 'EATX', 'ITX']
+  memory_type: miss=1.46% dtype=str sample=['DDR4', 'DDR5']
+  memory_slots: miss=26.99% dtype=float64 sample=['2.0', '4.0', '5.0', '8.0', '3.0']
+  max_memory_gb: miss=75.52% dtype=float64 sample=['64.0', '16.0', '128.0', '96.0', '32.0', '256.0', '192.0', '40.0', '10.0']
+  pcie_version: miss=4.81% dtype=float64 sample=['3.0', '4.0', '5.0', '2.0']
+  m2_slots: miss=3.56% dtype=float64 sample=['1.0', '0.0', '2.0', '3.0', '4.0', '5.0', '7.0', '6.0']
+  wifi_builtin: miss=0.0% dtype=bool sample=['False', 'True']
+  price_bdt: miss=0.0% dtype=float64 sample=['50000.0', '8000.0', '8300.0', '8400.0', '8450.0', '8500.0', '8600.0', '8700.0', '8900.0', '9000.0', '9100.0', '9200.0']
+  socket value_counts (top 20):
+socket
+LGA1700    170
+AM5        158
+LGA1851     65
+AM4         53
+NaN         14
+LGA1200     13
+LGA1151      4
+LGA1150      1
+  form_factor value_counts:
+form_factor
+MICRO-ATX    255
+ATX          198
+MINI-ITX      11
+NaN            6
+E-ATX          5
+EATX           2
+ITX            1
+  memory_type value_counts:
+memory_type
+DDR5    328
+DDR4    143
+NaN       7
+  chipset sample:
+chipset
+B760M    71
+Z790     49
+Z890     34
+B650M    33
+H610M    27
+B850M    24
+B850     21
+X870     19
+B550M    18
+X870E    18
+A520M    17
+B650     16
+B760     16
+B450M    14
+B860M    12
+B860     12
+H510M    11
+A620M     9
+B840M     9
+NaN       8
+
+=== GPU PROCESSED ===
+rows=552 cols=['availability', 'board_partner', 'brand', 'component_type', 'image_url', 'length_mm', 'memory_gb', 'memory_type', 'model', 'name', 'pcie_version', 'performance_score', 'price_bdt', 'product_url', 'recommended_psu_w', 'regular_price_bdt', 'source_site', 'tdp_w', 'tier_label']
+  brand: miss=0.0% dtype=str sample=['AFOX', 'MSI', 'Colorful', 'Asus', 'OCPC', 'AMD', 'GUNNIR', 'NVIDIA', 'MAXSUN', 'ZOTAC', 'PELADN', 'GIGABYTE']
+  board_partner: miss=2.36% dtype=str sample=['AFOX', 'MSI', 'Colorful', 'ASUS', 'OCPC', 'ARKTEK', 'PELADN', 'GUNNIR', 'Manli', 'GIGABYTE', 'ZOTAC', 'PNY']
+  model: miss=11.59% dtype=str sample=['RX 550', 'RX 580', 'RX 5500', 'GTX 750 Ti', 'RX 5500 XT', 'GTX 1660 Super', 'RX 6500 XT', 'GTX 1660 Ti', 'RTX 3050', 'RTX 2070 SUPER', 'RTX 5050', 'RX 7600 XT']
+  memory_gb: miss=0.0% dtype=int64 sample=['1', '2', '4', '8', '6', '12', '16', '24', '32', '20', '72', '48']
+  memory_type: miss=1.63% dtype=str sample=['GDDR3', 'GDDR5', 'GDDR6', 'GDDR7', 'GDDR6X', 'GDDR4']
+  pcie_version: miss=97.83% dtype=float64 sample=['8.0']
+  tdp_w: miss=97.83% dtype=float64 sample=['125.0', '120.0', '360.0', '600.0', '50.0', '70.0', '115.0', '160.0', '165.0', '220.0']
+  recommended_psu_w: miss=15.04% dtype=float64 sample=['300.0', '400.0', '500.0', '550.0', '350.0', '450.0', '650.0', '600.0', '750.0', '700.0', '800.0', '850.0']
+  length_mm: miss=90.76% dtype=float64 sample=['225.0', '200.0', '241.0', '310.0', '250.0', '300.0', '290.0', '260.0', '322.0', '112.0', '327.0', '289.0']
+  performance_score: miss=69.38% dtype=float64 sample=['3.0', '28.0', '26.0', '32.0', '42.0', '40.0', '45.0', '58.0', '63.0', '82.0', '64.0', '85.0']
+  price_bdt: miss=0.0% dtype=float64 sample=['5000.0', '5500.0', '5800.0', '6500.0', '7300.0', '7500.0', '8500.0', '10200.0', '14000.0', '14500.0', '15900.0', '16000.0']
+  brand value_counts:
+brand
+NVIDIA      417
+AMD          86
+GUNNIR       21
+GIGABYTE      7
+AFOX          6
+MSI           4
+Asus          4
+Colorful      3
+OCPC          1
+MAXSUN        1
+ZOTAC         1
+PELADN        1
+  memory_gb describe:
+count    552.000000
+mean      13.025362
+std        9.770288
+min        1.000000
+25%        8.000000
+50%       12.000000
+75%       16.000000
+max       96.000000
+  model sample: ['RX 550', 'RX 580', 'RX 5500', 'GTX 750 Ti', 'RX 5500 XT', 'GTX 1660 Super', 'RX 6500 XT', 'GTX 1660 Ti', 'RTX 3050', 'RTX 2070 SUPER', 'RTX 5050', 'RX 7600 XT']
+  name sample: ['AFOX NVIDIA GeForce GT 240 1GB GDDR3 Graphics Card', 'AFOX NVIDIA GeForce GT 610 2GB GDDR3 Graphics Card', 'MSI GT 710 2GD3H LP 2GB DDR3 Gaming Graphic Card', 'Colorful GeForce GT710-2GD3-V 2GB Graphics Card', 'AFOX NVIDIA GeForce GT 710 2GB GDDR3 Graphics Card']
+
+=== RAM PROCESSED ===
+rows=391 cols=['availability', 'brand', 'capacity_gb', 'component_type', 'image_url', 'kit_config', 'memory_type', 'name', 'price_bdt', 'product_url', 'regular_price_bdt', 'rgb', 'source_site', 'speed_mhz']
+  brand: miss=0.0% dtype=str sample=['OCPC', 'Netac', 'KingBank', 'G.SKILL', 'Team', 'Colorful', 'OSCOO', 'AITC', 'Corsair', 'Alimoto', 'Kingston', 'Lexar']
+  memory_type: miss=0.0% dtype=str sample=['DDR3', 'DDR4', 'DDR5']
+  capacity_gb: miss=0.0% dtype=int64 sample=['8', '4', '16', '32', '24', '48', '64']
+  kit_config: miss=0.0% dtype=str sample=['1x8GB', '1x4GB', '1x16GB', '1x32GB', '2x8GB', '1x24GB', '2x16GB', '1x48GB', '2x32GB']
+  speed_mhz: miss=0.0% dtype=int64 sample=['1600', '2666', '3200', '2400', '5600', '6000', '5200', '7200', '3600', '3733', '4266', '2933']
+  rgb: miss=0.0% dtype=bool sample=['False', 'True']
+  price_bdt: miss=0.0% dtype=float64 sample=['3400.0', '3900.0', '3950.0', '6900.0', '7000.0', '7100.0', '7200.0', '7300.0', '7500.0', '7700.0', '7800.0', '8000.0']
+  memory_type value_counts:
+memory_type
+DDR5    229
+DDR4    157
+DDR3      5
+  kit_config value_counts:
+kit_config
+1x16GB    205
+1x8GB     106
+1x32GB     51
+1x4GB      13
+1x24GB      5
+2x16GB      4
+1x48GB      4
+2x8GB       2
+2x32GB      1
+  capacity_gb value_counts:
+capacity_gb
+16    207
+8     106
+32     55
+4      13
+24      5
+48      4
+64      1
+
+=== SSD PROCESSED ===
+rows=403 cols=['availability', 'brand', 'capacity_gb', 'component_type', 'form_factor', 'image_url', 'interface', 'name', 'price_bdt', 'product_url', 'read_speed_mbps', 'regular_price_bdt', 'source_site', 'storage_type']
+  brand: miss=0.99% dtype=str sample=['Twinmos', 'BIOSTAR', 'Netac', 'OCPC', 'Transcend', 'NCX', 'KingBank', 'Patriot', 'OSCOO', 'Team', 'MiPhi', 'Colorful']
+  storage_type: miss=0.0% dtype=str sample=['SATA SSD', 'NVMe SSD']
+  capacity_gb: miss=0.0% dtype=int64 sample=['512', '128', '120', '1024000', '256', '240', '122880', '250', '61440', '153600', '480', '245760']
+  interface: miss=13.65% dtype=str sample=['SATA III', 'SATAIII', 'PCIe Gen 3', 'SATA 3', 'SATA', 'PCIe Gen3', 'NVMe PCIe Gen3', 'NVMe PCIe Gen 3', 'PCIe Gen4', 'NVMe PCIe Gen4', 'PCIe Gen 4', 'NVMe PCIe Gen 4']
+  form_factor: miss=1.49% dtype=str sample=['2.5"', 'M.2']
+  read_speed_mbps: miss=61.04% dtype=float64 sample=['580.0', '510.0', '3550.0', '970.0', '550.0', '1500.0', '520.0', '560.0', '1600.0', '3000.0', '1800.0', '3300.0']
+  price_bdt: miss=0.0% dtype=float64 sample=['9200.0', '2899.0', '3400.0', '3450.0', '4000.0', '3500.0', '3799.0', '3800.0', '4400.0', '4500.0', '4900.0', '4999.0']
+  interface value_counts:
+interface
+SATA III            67
+PCIe Gen4           65
+NaN                 55
+PCIe Gen3           48
+SATA                36
+NVMe PCIe Gen4      30
+SATAIII             28
+NVMe PCIe Gen3      20
+PCIe Gen 4           9
+PCIe Gen5            9
+SATA 3               7
+NVMe PCIe Gen 4      7
+PCIe Gen 5           6
+PCIe Gen 3           5
+NVMe PCIe Gen 3      5
+NVMe  PCIe Gen 3     3
+NVME PCIe Gen 5      1
+NVMe PCIe Gen5       1
+SATA3                1
+  form_factor value_counts:
+form_factor
+M.2     293
+2.5"    104
+NaN       6
+  capacity_gb value_counts:
+capacity_gb
+1024       112
+512         56
+2048        52
+256         48
+128         28
+500         25
+250         18
+4096        14
+480          9
+120          8
+240          8
+960          4
+122880       3
+307200       3
+61440        2
+245760       2
+1024000      1
+153600       1
+262144       1
+163840       1
+
+=== HDD PROCESSED ===
+rows=115 cols=['availability', 'brand', 'capacity_gb', 'component_type', 'form_factor', 'image_url', 'interface', 'name', 'price_bdt', 'product_url', 'read_speed_mbps', 'regular_price_bdt', 'source_site', 'storage_type']
+  brand: miss=0.0% dtype=str sample=['Toshiba', 'Seagate', 'WESTERN DIGITAL', 'Hikvision']
+  storage_type: miss=0.0% dtype=str sample=['HDD']
+  capacity_gb: miss=0.0% dtype=int64 sample=['2048', '4096', '6144', '10240', '12288', '16384', '20480', '1024', '3072', '8192', '14336', '18432']
+  interface: miss=1.74% dtype=str sample=['SATA', 'SATA 3', 'Sata', 'SATA III']
+  form_factor: miss=18.26% dtype=str sample=['3.5"', '2.5"']
+  read_speed_mbps: miss=98.26% dtype=float64 sample=['210.0']
+  price_bdt: miss=0.0% dtype=float64 sample=['15500.0', '22500.0', '31500.0', '51900.0', '52300.0', '55000.0', '55700.0', '59500.0', '59900.0', '75800.0', '77500.0', '3900.0']
+
+=== PSU PROCESSED ===
+rows=340 cols=['availability', 'brand', 'component_type', 'efficiency_rating', 'form_factor', 'image_url', 'modular_type', 'name', 'price_bdt', 'product_url', 'regular_price_bdt', 'source_site', 'wattage']
+  brand: miss=0.0% dtype=str sample=['T-WOLF', 'Value-Top', 'Others', 'Xtreme', 'Solitine', 'Golden Field', 'Huntkey', 'Thermaltake', 'GAMDIAS', '1STPLAYER', 'MSI', 'Ocypus']
+  wattage: miss=3.82% dtype=float64 sample=['350.0', '200.0', '450.0', '230.0', '500.0', '300.0', '400.0', '650.0', '550.0', '600.0', '700.0', '750.0']
+  efficiency_rating: miss=15.88% dtype=str sample=['80+ White', '80+ Bronze', '80+ Gold', '80+ Platinum', '80+ Titanium', '80+ Standard']
+  modular_type: miss=28.24% dtype=str sample=['Non-Modular', 'Full-Modular', 'Semi-Modular']
+  form_factor: miss=48.24% dtype=str sample=['ATX', 'SFX']
+  price_bdt: miss=0.0% dtype=float64 sample=['1250.0', '1300.0', '1350.0', '1360.0', '1600.0', '1650.0', '1950.0', '2000.0', '2175.0', '2350.0', '2400.0', '2499.0']
+  wattage value_counts:
+wattage
+850.0     53
+750.0     50
+1000.0    44
+650.0     34
+550.0     28
+500.0     15
+1200.0    15
+NaN       13
+450.0     11
+1300.0     9
+350.0      8
+300.0      8
+600.0      8
+120.0      7
+400.0      6
+200.0      5
+1500.0     5
+1600.0     5
+700.0      4
+800.0      3
+  efficiency_rating value_counts:
+efficiency_rating
+80+ Gold        156
+80+ Bronze       74
+NaN              54
+80+ Platinum     37
+80+ Standard     11
+80+ White         4
+80+ Titanium      4
+  modular_type value_counts:
+modular_type
+Full-Modular    144
+NaN              96
+Non-Modular      91
+Semi-Modular      9
+
+=== CASE PROCESSED ===
+rows=620 cols=['availability', 'brand', 'component_type', 'form_factor_support', 'image_url', 'included_fans', 'max_gpu_length_mm', 'name', 'price_bdt', 'product_url', 'psu_included', 'regular_price_bdt', 'source_site']
+  brand: miss=0.0% dtype=str sample=['Antec', 'MaxGreen', 'T-WOLF', 'Golden Field', 'Value-Top', 'PC Power', '1STPLAYER', 'GAMDIAS', 'Monarch', 'Xigmatek', 'Deepcool', 'Acer']
+  form_factor_support: miss=0.48% dtype=str sample=['ITX, MICRO-ATX', 'ATX', 'ATX, ITX, MATX', 'MICRO-ATX', 'MICRO ATX', 'MICRO ATX, MINI ITX', 'ATX, MINI ITX', 'MICRO-ATX, MINI ITX', 'ATX, ITX, MICRO-ATX', 'ATX, MICRO-ATX, MINI ITX', 'ATX, ITX', 'ATX, MICRO ATX, MINI ITX']
+  max_gpu_length_mm: miss=97.58% dtype=float64 sample=['420.0', '400.0', '120.0', '280.0', '330.0', '425.0', '413.0', '426.0']
+  included_fans: miss=100.0% dtype=float64 sample=[]
+  psu_included: miss=0.0% dtype=bool sample=['False', 'True']
+  price_bdt: miss=0.0% dtype=float64 sample=['1500.0', '2200.0', '2399.0', '2400.0', '2500.0', '2600.0', '2700.0', '2750.0', '2800.0', '2900.0', '3000.0', '3100.0']
+  form_factor_support value_counts:
+form_factor_support
+ATX, MICRO-ATX, MINI-ITX           89
+ATX                                76
+ATX, E-ATX, MICRO-ATX, MINI-ITX    57
+ATX, ITX                           48
+ATX, E-ATX, MICRO ATX, MINI ITX    39
+ATX, MICRO ATX, MINI ITX           33
+ATX, ITX, MICRO-ATX                32
+ATX, MINI-ITX                      21
+ATX, ITX, MICRO ATX                19
+ATX, E-ATX, ITX                    11
+ATX, E-ATX, MINI-ITX               11
+MATX, MICRO-ATX, MINI-ITX          10
+ATX, MICROATX, MINI-ITX            10
+ITX, MICRO ATX                     10
+ATX, EATX, MICRO-ATX, MINI-ITX     10
+ATX, MATX, MINI-ITX                 8
+ATX, MICRO ATX                      8
+ATX, E-ATX, MINI ITX                7
+ATX, MATX, MICRO-ATX, MINI-ITX      6
+MICRO ATX, MICRO-ATX, MINI-ITX      6
+
+=== CPU COOLER PROCESSED ===
+rows=486 cols=['availability', 'brand', 'component_type', 'cooler_type', 'fan_size_mm', 'image_url', 'name', 'price_bdt', 'product_url', 'radiator_size_mm', 'regular_price_bdt', 'socket_compatibility', 'source_site', 'tdp_rating_w']
+  brand: miss=0.0% dtype=str sample=['Deepcool', 'Value-Top', 'ARCTIC', 'Xtreme', 'Thermaltake', 'Ocypus', '1STPLAYER', 'GAMDIAS', 'upHere', 'Cooler Master', 'MSI', 'Xigmatek']
+  cooler_type: miss=0.0% dtype=str sample=['Air', 'AIO / Liquid']
+  radiator_size_mm: miss=81.28% dtype=float64 sample=['25.0', '45.0', '97.0', '410.0', '400.0', '63.0', '330.0', '20.0', '380.0', '56.0', '450.0', '81.0']
+  fan_size_mm: miss=3.91% dtype=float64 sample=['56.0', '25.0', '132.0', '112.0', '121.0', '95.0', '133.0', '47.0', '150.0', '0.0', '152.0', '120.0']
+  socket_compatibility: miss=1.65% dtype=str sample=['LGA1700, LGA1851', 'AM4, AM5', 'AM4, AM5, LGA1700', 'AM4, AM5, LGA1851', 'AM4, AM5, LGA2066', 'AM4, LGA2066', 'AM4, AM5, LGA1700, LGA1851', 'AM4, AM5, LGA1150, LGA1151, LGA1155, LGA1200, LGA1700, LGA2011, LGA2066', 'AM4, AM5, LGA1150, LGA1151, LGA1155, LGA1200, LGA1700', 'AM4, AM5, LGA2066, STRX4', 'AM4, LGA1700', 'AM4, AM5, LGA1200, LGA1366, LGA1700, LGA1851, LGA2011, LGA2066']
+  tdp_rating_w: miss=96.71% dtype=float64 sample=['100.0', '90.0', '200.0', '320.0', '270.0', '180.0', '220.0', '230.0', '250.0']
+  price_bdt: miss=0.0% dtype=float64 sample=['400.0', '700.0', '800.0', '1150.0', '1250.0', '1300.0', '1350.0', '1400.0', '1800.0', '1950.0', '1999.0', '2290.0']
+  cooler_type value_counts:
+cooler_type
+AIO / Liquid    293
+Air             193
+
+=== RAW SPEC JSON DENSITY ===
+  case_raw.csv: rows=660 nonempty_spec=652 (98.8%)
+  cpu_cooler_raw.csv: rows=533 nonempty_spec=530 (99.4%)
+  cpu_raw.csv: rows=120 nonempty_spec=120 (100.0%)
+  gpu_raw.csv: rows=570 nonempty_spec=569 (99.8%)
+  hdd_raw.csv: rows=122 nonempty_spec=122 (100.0%)
+  motherboard_raw.csv: rows=509 nonempty_spec=508 (99.8%)
+  psu_raw.csv: rows=357 nonempty_spec=357 (100.0%)
+  ram_raw.csv: rows=411 nonempty_spec=409 (99.5%)
+  ssd_raw.csv: rows=419 nonempty_spec=419 (100.0%)
+
+=== SOCKET CROSS-CHECK (CPU vs MB) ===
+  CPU sockets: ['AM4', 'AM5']
+  MB sockets: ['AM4', 'AM5', 'LGA1150', 'LGA1151', 'LGA1200', 'LGA1700', 'LGA1851']
+  CPU-only: []
+  MB-only: ['LGA1150', 'LGA1151', 'LGA1200', 'LGA1700', 'LGA1851']
+  intersection: ['AM4', 'AM5']
+
+=== MEMORY TYPE CROSS-CHECK ===
+  CPU: ['DDR4', 'DDR5']
+  MB: ['DDR4', 'DDR5']
+  RAM: ['DDR3', 'DDR4', 'DDR5']
+
+=== ALL_PARTS ===
+rows=3499 cols=55
+component_type counts:
+component_type
+case           620
+gpu            552
+storage        518
+cpu_cooler     486
+motherboard    478
+ram            391
+psu            340
+cpu            114
+null-heavy columns (>50% miss): base_clock_ghz=98.14%, board_partner=84.6%, boost_clock_ghz=97.03%, capacity_gb=74.02%, chipset=86.57%, cooler_type=86.11%, cores=96.74%, efficiency_rating=91.83%, fan_size_mm=86.65%, form_factor=67.45%, form_factor_support=82.37%, generation=98.54%, has_igpu=96.74%, image_url=100.0%, included_fans=100.0%, interface=86.82%, kit_config=88.83%, l2_cache_mb=100.0%, l3_cache_mb=100.0%, length_mm=98.54%, m2_slots=86.82%, max_gpu_length_mm=99.57%, max_memory_gb=96.66%, memory_gb=84.22%, memory_max_speed_mhz=98.34%, memory_slots=90.03%, memory_type=56.7%, model=86.05%, modular_type=93.03%, pcie_version=86.65%, performance_score=94.08%, psu_included=82.28%, radiator_size_mm=97.4%, read_speed_mbps=95.46%, recommended_psu_w=86.6%, regular_price_bdt=100.0%, rgb=88.83%, series=96.74%, socket=86.6%, socket_compatibility=86.34%, speed_mhz=88.83%, storage_type=85.2%, tdp_rating_w=99.54%, tdp_w=96.6%, threads=96.77%, tier_label=94.08%, wattage=90.65%, wifi_builtin=86.34%
+
+=== BENCHMARK REFERENCE ===
+rows=51 cols=['category', 'model_key', 'performance_score', 'tier_label']
+   category                 model_key  performance_score  tier_label
+0       cpu        pentium gold g6400                  8       Entry
+1       cpu        pentium gold g6405                  9       Entry
+2       cpu          athlon pro 300ge                 10       Entry
+3       cpu             ryzen 3 2200g                 12       Entry
+4       cpu             ryzen 3 3200g                 15       Entry
+5       cpu             core i3 10100                 18      Budget
+6       cpu            core i3 10100f                 18      Budget
+7       cpu              ryzen 3 4100                 20      Budget
+8       cpu             ryzen 5 2400g                 19      Budget
+9       cpu             ryzen 5 3400g                 22      Budget
+10      cpu              ryzen 5 3500                 24      Budget
+11      cpu              ryzen 5 3600                 32         Mid
+12      cpu             core i5 10400                 30         Mid
+13      cpu            core i5 10400f                 30         Mid
+14      cpu             core i5 10500                 32         Mid
+15      cpu             core i5 10505                 32         Mid
+16      cpu              ryzen 5 5500                 34         Mid
+17      cpu              ryzen 5 5600                 40         Mid
+18      cpu             ryzen 5 8400f                 46         Mid
+19      cpu             core i3 12100                 33         Mid
+20      cpu             core i3 13100                 35         Mid
+21      cpu             core i5 14500                 58        High
+22      cpu             ryzen 7 3700x                 44        High
+23      cpu         ryzen 7 pro 5755g                 45        High
+24      cpu           ryzen 7 9850x3d                 78  Enthusiast
+25      cpu          core ultra 5 225                 50        High
+26      cpu         core ultra 5 250k                 62        High
+27      cpu         core ultra 7 270k                 70  Enthusiast
+28      cpu  ryzen threadripper 1900x                 38        High
+29      gpu                    gt 710                  3       Entry
+30      gpu                  gtx 1650                 20      Budget
+31      gpu            gtx 1660 super                 28      Budget
+32      gpu                  rtx 3050                 32      Budget
+33      gpu                rx 6500 xt                 26      Budget
+34      gpu                   rx 6600                 38         Mid
+35      gpu                  rtx 4060                 45         Mid
+36      gpu                   rx 7600                 42         Mid
+37      gpu                  rtx 3060                 40         Mid
+38      gpu               rtx 4060 ti                 52         Mid
+39      gpu                rx 6650 xt                 41         Mid
+40      gpu                rx 6700 xt                 50        High
+41      gpu                  rtx 4070                 64        High
+42      gpu                rx 7700 xt                 58        High
+43      gpu                  rtx 3070                 55        High
+44      gpu            rtx 4070 super                 70        High
+45      gpu                rx 7800 xt                 63        High
+46      gpu               rtx 4070 ti                 75  Enthusiast
+47      gpu                  rtx 4080                 85  Enthusiast
+48      gpu                rx 7900 xt                 82  Enthusiast
+49      gpu               rx 7900 xtx                 90  Enthusiast
+50      gpu                  rtx 4090                100  Enthusiast
+
+=== NAMING / FORMAT ANOMALIES ===
+GPU brands (may mix chipset maker & partner): {'NVIDIA': 417, 'AMD': 86, 'GUNNIR': 21, 'GIGABYTE': 7, 'AFOX': 6, 'MSI': 4, 'Asus': 4, 'Colorful': 3, 'OCPC': 1, 'MAXSUN': 1, 'ZOTAC': 1, 'PELADN': 1}
+RAM kit_config full: {'1x16GB': 205, '1x8GB': 106, '1x32GB': 51, '1x4GB': 13, '1x24GB': 5, '2x16GB': 4, '1x48GB': 4, '2x8GB': 2, '2x32GB': 1}
+Case form_factor_support long examples (0):
+Cooler socket_compatibility examples:
+  LGA1700, LGA1851
+  AM4, AM5
+  AM4, AM5, LGA1700
+  AM4, AM5
+  AM4, AM5, LGA1700
+  LGA1700, LGA1851
+  AM4, AM5
+  AM4, AM5, LGA1851
+PSU efficiency full: {'80+ Gold': 156, '80+ Bronze': 74, nan: 54, '80+ Platinum': 37, '80+ Standard': 11, '80+ White': 4, '80+ Titanium': 4}
+SSD capacity unique: [120, 128, 240, 250, 256, 480, 500, 512, 960, 1024, 1920, 2048, 3932, 4096, 8192, 51200, 61440, 122880, 143360, 153600, 163840, 204800, 245760, 262144, 307200, 358400, 1024000]
+HDD capacity unique: [1024, 2048, 3072, 4096, 6144, 8192, 10240, 12288, 14336, 16384, 18432, 20480, 22528, 24576]
+
+=== RAW CPU SAMPLE (first 2 with key fields) ===
+  raw cpu columns: ['availability', 'brand', 'bullet_specs', 'component_type', 'image_url', 'name', 'price_bdt', 'product_id', 'product_url', 'regular_price_bdt', 'source_site', 'spec_raw_json']
+  name=AMD Ryzen 3 2200G Quad-Core Processor With Radeon Vega 8 Graphics
+  brand=AMD price=4900.0 avail=In Stock
+  bullet_specs=nan
+  spec_raw_json={"Base Frequency": "1100 MHz", "Maximum Turbo Frequency": "3.7GHz", "Cache": "Total L2 Cache 2MB , Total L3 Cache 4MB", "Cores": "4", "Threads": "4", "Default TDP": "65W", "cTDP": "46-65W", "Supported Technologies": "AMD SenseMI Technology , AMD Ryzen™ Master Utility , Enmotus FuzeDrive™ for AMD Ryzen™ , Radeon™ Software , Radeon™ FreeSync Technology", "Processor Graphics": "Radeon™ Vega 8 Processor Graphics", "Core Count": "8", "Manufacturing Warranty": "03 years (No Warranty for Fan or Cooler)
+
+  name=AMD Athlon PRO 300GE AM4 Socket Desktop Processor with Radeon Vega 3 Graphics (Rebox)
+  brand=AMD price=5200.0 avail=In Stock
+  bullet_specs=nan
+  spec_raw_json={"Base Frequency": "3.4GHz", "Cache": "Total L1 Cache 192KB Total L2 Cache 1MB Total L3 Cache 4MB", "Cores": "CPU Cores 2 GPU Cores 3 Compute Cores: 5 (2 CPU + 3 GPU)", "Threads": "4", "Default TDP": "35W", "Maximum Speed": "2667MHz", "Type": "DDR4", "Max Number of Channels": "2", "Processor Graphics": "1100 MHz", "Core Count": "3", "Manufacturing Warranty": "3 Years"}
+
+
+=== RAW GPU SAMPLE ===
+  name=AFOX NVIDIA GeForce GT 240 1GB GDDR3 Graphics Card
+  brand=AFOX price=5000.0
+  bullet_specs=nan
+  spec_raw_json={"Type": "NVIDIA Geforce GT 240", "Size": "1GB", "Resolution": "D-Sub Max Resolution: 2048 x 1536 DVI Max Resolution: 2560 x 1600", "Core Clock": "Engine Clock : 550 MHz", "Memory Clock": "1400 MHz", "BUS Type": "PCI Express 2.0", "Memory Interface": "128-Bit", "HDMI": "1 x HDMI", "D-Sub": "1 x D-Sub", "DVI": "1 x DVI", "HDCP": "Yes", "Manufacturing Warranty": "02 Years"}
+
+  name=AFOX NVIDIA GeForce GT 610 2GB GDDR3 Graphics Card
+  brand=AFOX price=5500.0
+  bullet_specs=nan
+  spec_raw_json={"Type": "NVIDIA Geforce GT 610", "Size": "2GB", "Resolution": "D-Sub Max Resolution: 2048 x 1536 DVI Max Resolution: 2560 x 1600", "Core Clock": "Base Clock : 810 MHz", "Memory Clock": "1333 MHz", "BUS Type": "PCI Express 2.0", "Memory Interface": "64-Bit", "HDMI": "1 x HDMI", "D-Sub": "1 x VGA", "DVI": "1 x DVI", "HDCP": "Yes", "Manufacturing Warranty": "02 Years"}
+
+
+=== SPEC_RAW_JSON KEY FREQUENCY (top keys per category) ===
+  case_raw.csv: parsed_dicts=200; top_keys=[('Motherboard Support', 196), ('Color(s)', 196), ('Warranty', 195), ('Dimensions', 180), ('Type', 179), ('I/O Port', 168), ('Fan Support', 165), ('Maximum Graphics Card Length', 163), ('Maximum CPU Cooler Height', 162), ('Tempered  Glass Panel', 161), ('Drive Bays', 160), ('Pre- Installed Fans', 157), ('Expansion Slots', 144), ('Material', 111), ('PSU', 109), ('Radiator Support', 106), ('Side Panel', 94), ('Maximum PSU Length', 85), ('Front Panel', 85), ('Weight', 80)]
+  cpu_cooler_raw.csv: parsed_dicts=200; top_keys=[('Fan Speed', 197), ('Dimension', 197), ('Warranty', 197), ('Intel', 194), ('Type', 192), ('AMD', 192), ('Noise', 184), ('Fan Airflow', 181), ('Connector', 179), ('Air Pressure', 174), ('Others', 136), ('Weight', 123), ('Material', 120), ('LED Number', 73)]
+  cpu_raw.csv: parsed_dicts=120; top_keys=[('Base Frequency', 120), ('Cache', 120), ('Cores', 120), ('Manufacturing Warranty', 120), ('Threads', 119), ('Default TDP', 119), ('Type', 116), ('Maximum Turbo Frequency', 113), ('Max Number of Channels', 110), ('Maximum Speed', 102), ('Processor Graphics', 88), ('Maximum Size', 88), ('Max Dynamic Frequency', 60), ('Supported Technologies', 52), ('Core Count', 51), ('CPU Cooler', 44), ('Max Resolution', 39), ('cTDP', 23), ('Max Video Memory', 11)]
+  gpu_raw.csv: parsed_dicts=200; top_keys=[('Type', 198), ('Size', 198), ('HDMI', 198), ('Manufacturing Warranty', 198), ('BUS Type', 189), ('Display Port', 186), ('Dimensions', 180), ('Memory Clock', 177), ('Resolution', 175), ('Core Clock', 169), ('Others', 166), ('Recommended PSU', 165), ('Memory Interface', 163), ('Connectors', 158), ('Multi Display', 157), ('OpenGL', 148), ('CUDA Cores', 137), ('DirectX', 135), ('Consumption', 106), ('HDCP', 79)]
+  hdd_raw.csv: parsed_dicts=122; top_keys=[('Capacity', 105), ('Interface', 105), ('Manufacturing Warranty', 105), ('RPM Class', 104), ('Type', 99), ('Size', 79), ('Read/Write Speed', 62), ('Others', 45), ('Internal or External', 17), ('Capacity (GB)', 17), ('Warranty', 17), ('Interface type', 14), ('Buffer size', 13), ('RPM', 10), ('Rotational speed', 8), ('Idle Mode', 5), ('Seek Mode 0', 5), ('Formatted Capacity', 4), ('Form factor', 3), ('Supported interface standards', 3)]
+  motherboard_raw.csv: parsed_dicts=200; top_keys=[('Chipset', 198), ('Supported CPU', 197), ('PCI', 197), ('Type', 197), ('LAN Port (s)', 197), ('Supported Storage', 197), ('Manufacturing Warranty', 197), ('Form Factor', 196), ('Audio', 196), ('Slots', 196), ('Maximum Memory', 196), ('Supported Memory', 195), ('Internal I/O Ports', 194), ('HDMI', 190), ('USB (s)', 190), ('Graphics', 189), ('Special Features', 177), ('TPM (Trusted Platform Module )', 155), ('BIOS', 146), ('RAID', 144)]
+  psu_raw.csv: parsed_dicts=200; top_keys=[('Manufacturing Warranty', 200), ('Fan Size', 184), ('Modular Type', 178), ('Certification', 167), ('PCI-E', 163), ('SATA', 154), ('Total Power', 149), ('Voltage', 145), ('Others', 143), ('Main Power', 140), ('Efficiency (Approx.)', 128), ('CPU', 127), ('Frequency Range', 115), ('Current', 108), ('Molex', 84), ('AC Input', 78), ('DC Output', 62), ('Continuous Power', 44), ('Peak Power', 32), ('Floppy', 27)]
+  ram_raw.csv: parsed_dicts=200; top_keys=[('Warranty', 198), ('Type', 197), ('Capacity', 197), ('Operating voltage', 197), ('Frequency', 193), ('Latency', 190), ('Pin', 130), ('Heat Sink Color', 110), ('Dimension', 61), ('Others', 47), ('PMIC', 12)]
+  ssd_raw.csv: parsed_dicts=200; top_keys=[('Capacity', 200), ('Sequential R/W', 200), ('Manufacturing Warranty', 200), ('Interface', 198), ('Form Factor', 183), ('Operating Temperature', 169), ('Dimension', 145), ('Flash Type', 130), ('Weight', 123), ('Storage Temperature', 119), ('MTBF', 118), ('Others', 82), ('TBW', 72), ('Shock resistance', 64), ('Color', 47), ('Vibration Resistance', 29)]
